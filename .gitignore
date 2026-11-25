@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+raw/
+*.jsonl
+ppd_items.csv
+.env
+kroger/

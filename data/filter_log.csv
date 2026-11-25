@@ -1,0 +1,14 @@
+step,rows
+PPD items,431569
+PPD items with a 12 digit UPC,409089
+Kroger products with a price,21519
+joined on UPC,21532
+one row per UPC,21519
+"sold by unit, not by weight",21512
+serving size in g or ml,21334
+serving size above 0,21333
+PPD and Kroger names share a word,21284
+package weight known from Kroger,21226
+nutrients physically possible per 100 g,21162
+price per 100 g inside the 0.5 to 99.5 percentile,20950
+"of those, rows with protein above 0",15229
