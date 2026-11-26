@@ -1,0 +1,58 @@
+PASS  all required columns present
+PASS  no missing values in required columns
+PASS  no infinite values
+PASS  UPC is 12 digits with a valid check digit
+PASS  one row per UPC
+PASS  rows are sorted by UPC
+PASS  price is positive  (min 0.33, max 59.96)
+PASS  package weight between 3 g and 25 kg  (min 13.0, max 10788)
+PASS  serving size at least 5
+PASS  serving is not larger than the package
+PASS  serving unit is g or ml and matches is_liquid
+PASS  no negative nutrient values
+PASS  protein, fat and carbs each at most 100 g per 100 g
+PASS  protein + fat + carbs at most 105 g per 100 g  (max 105.0)
+PASS  sugars and fiber not above total carbs
+PASS  calories at most 900 per 100 g  (max 900)
+PASS  sodium at most 40,000 mg per 100 g  (max 21400)
+PASS  no label with 0 calories but real macros
+PASS  price_100g equals price / package_g * 100
+PASS  log_price_100g equals log(price_100g)
+PASS  log_package_g equals log(package_g)
+PASS  protein target present exactly when protein is above 0
+PASS  price_per_g_protein equals price / grams of protein in the package
+PASS  weight_checks is 0, 1 or 2
+PASS  label_check has only kept statuses
+PASS  verified flag matches its definition
+PASS  row count never goes up after the join
+PASS  filter log ends at the dataset's row count  (17611)
+PASS  kept rows + dropped rows = joined rows  (17611 + 3907 = 21518)
+PASS  no UPC is both kept and dropped
+
+rows                                   17611
+weight confirmed by 2 other sources    7707
+weight confirmed by 1 other source     9320
+weight from a single source            584
+label confirmed by Kroger's label      14786
+label with nothing to compare against  2825
+weight and label both confirmed        14293  (81.2%)
+in stock at the store on fetch day     8716  (49.5%)
+price more than 3 robust SDs from its category median: all 1.82%, verified 1.75%, not verified 2.11%
+
+dropped rows by reason
+   1121  label: conflict
+    897  serving size of at least 5 g or ml
+    532  label: double_scaled
+    413  label values physically possible
+    264  package weight: conflict
+    178  serving size in g or ml
+    176  price per 100 g inside the 0.5 to 99.5 percentile
+    104  package weight: unit_mismatch
+     73  USDA name and Kroger name are the same product
+     61  label: unreliable category
+     38  package weight: ambiguous_multipack
+     29  serving is not larger than the package
+     14  package weight: no_weight
+      7  sold by unit, not by weight
+
+ALL CHECKS PASSED

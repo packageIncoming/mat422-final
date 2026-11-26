@@ -1,0 +1,4 @@
+model,r2_all_test_rows,r2_without_known_errors,known_errors_in_test,known_errors_in_dataset
+ridge,0.7219708614127174,0.7229959724522087,2,7
+boosting,0.8631051819604877,0.8647412716293814,2,7
+boosting minus ridge,0.1411343205477703,0.1417452991771727,2,7

@@ -1,0 +1,11 @@
+quantity,value
+protein_minus_fat,-0.006954716300954428
+protein_minus_fat_se,0.0259120444956633
+protein_minus_fat_p,0.788397684132006
+shelf_price_elasticity_to_package_size,0.5054551982162265
+breusch_pagan_lm,955.959108585364
+breusch_pagan_p,4.413662113404915e-115
+max_vif,94.69235865709452
+condition_number,24.087597669267808
+residual_skew,-0.14357693399362786
+residual_excess_kurtosis,0.624258082602839

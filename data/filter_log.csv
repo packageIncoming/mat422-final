@@ -1,14 +1,16 @@
 step,rows
 PPD items,431569
-PPD items with a 12 digit UPC,409089
+PPD items with a valid 12 digit UPC,408383
 Kroger products with a price,21519
-joined on UPC,21532
-one row per UPC,21519
-"sold by unit, not by weight",21512
-serving size in g or ml,21334
-serving size above 0,21333
-PPD and Kroger names share a word,21284
-package weight known from Kroger,21226
-nutrients physically possible per 100 g,21162
-price per 100 g inside the 0.5 to 99.5 percentile,20950
-"of those, rows with protein above 0",15229
+joined on UPC,21518
+"sold by unit, not by weight",21511
+serving size in g or ml,21333
+serving size of at least 5 g or ml,20436
+USDA name and Kroger name are the same product,20363
+package weight known and consistent,19943
+serving is not larger than the package,19914
+label values physically possible,19501
+USDA label does not contradict Kroger's label,17787
+price per 100 g inside the 0.5 to 99.5 percentile,17611
+"of those, rows with protein above 0",13659
+"of those, weight and label both confirmed by a second source",14293

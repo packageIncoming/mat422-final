@@ -1,0 +1,4 @@
+model,r2,r2_shelf_price,r2_brands_held_out
+"boosting, category + package size",0.7919035591383596,0.6266666792347015,0.6907172510720299
+"boosting, label + package size, no category",0.8411621018307462,0.7150384709062131,0.739778510823456
+"boosting, label + package size + category",0.8631051819604877,0.7544052324843324,0.7530682384507287

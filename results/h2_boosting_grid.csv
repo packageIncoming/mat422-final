@@ -1,0 +1,7 @@
+params,mean_test_score,std_test_score
+"{'histgradientboostingregressor__learning_rate': 0.05, 'histgradientboostingregressor__max_leaf_nodes': 15}",0.8357680177641355,0.00472669887788959
+"{'histgradientboostingregressor__learning_rate': 0.05, 'histgradientboostingregressor__max_leaf_nodes': 31}",0.8469568383554119,0.005585146623047575
+"{'histgradientboostingregressor__learning_rate': 0.05, 'histgradientboostingregressor__max_leaf_nodes': 63}",0.8523416843047944,0.0034425031881186413
+"{'histgradientboostingregressor__learning_rate': 0.1, 'histgradientboostingregressor__max_leaf_nodes': 15}",0.8414983198271914,0.005051901124337408
+"{'histgradientboostingregressor__learning_rate': 0.1, 'histgradientboostingregressor__max_leaf_nodes': 31}",0.8473556482406226,0.0027302470908259877
+"{'histgradientboostingregressor__learning_rate': 0.1, 'histgradientboostingregressor__max_leaf_nodes': 63}",0.852529231145127,0.0021369447374629327
