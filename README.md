@@ -13,6 +13,7 @@ This joins the ProteinPerDollar nutrition database (USDA Branded Foods) to Kroge
 - `src/h2_boosting.py` is the H2 comparison of ridge against gradient boosting. It takes about 4 minutes.
 - `src/h3_pca_kmeans.py` is the H3 test. PCA of the seven nutrients, then k-means on the first three components.
 - `src/secondary_protein.py` runs the secondary analyses. Price per gram of protein, logistic regression and category premiums.
+- `src/eda.py` is the exploratory analysis from the plan. It draws figures 15 to 18 and writes MAPE on raw price.
 - `src/sensitivity_known_errors.py` scores the test set with and without the rows in `data/known_errors.csv`.
 - `src/make_figures.py` draws the 14 paper figures (`figures/fig01` to `fig14`) from the saved results.
 - `results/` and `figures/` hold the output of the model scripts. Files ending in `_verified` use only the verified rows.
@@ -59,6 +60,7 @@ python src/h1_within_category.py
 python src/h2_boosting.py
 python src/h3_pca_kmeans.py
 python src/secondary_protein.py
+python src/eda.py
 python src/sensitivity_known_errors.py
 python src/make_figures.py
 ```
